@@ -1,6 +1,6 @@
 # PR Practice
 
-A tiny calculator library used to practice openning pull requests on GitHub.
+A tiny calculator library used to practice opening pull requests on GitHub.
 
 ## Functions
 
@@ -8,6 +8,10 @@ A tiny calculator library used to practice openning pull requests on GitHub.
 - `subtract(a, b)`
 - `multiply(a, b)`
 - `divide(a, b)`
+
+## Requirements
+
+- Python 3.8+
 
 ## Running tests
 
